@@ -7,6 +7,25 @@ for calibrating the jet energy scale. It is built on top of the event
 data processing framework
 [Artus](https://github.com/KIT-CMS/Artus "Artus Analysis").
 
+## Repository structure
+
+This repository hosts the source code and configuration files for
+*Excalibur* and the associated plotting tool, *Merlin*.
+The directory structure is as follows:
+
+- `Compile` (*Excalibur* source code)
+- `Plotting` (*Merlin* plotting tool source code and configs)
+- `cfg` (configuration files for Excalibur)
+- `data` (correction factors, weight files, etc.)
+- `docs` (*Excalibur* documentation)
+- `scripts` (init scripts and other useful tools)
+- `test` (test scripts)
+
+The following directories are created when running *Merlin*
+(`merlin.py`):
+- `plots` (ouput files created by *Merlin*)
+- `websync` (temporary folder for web sync when running with `--www`)
+
 ## Input Format
 
 Both **Artus** and **Excalibur** make use of event data stored in
