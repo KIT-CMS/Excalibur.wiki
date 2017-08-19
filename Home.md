@@ -7,5 +7,5 @@ data processing framework
 
 
 This Wiki is still under construction. Please refer to the
-[README](https://github.com/KIT-CMS/Excalibur/blob/master/README.md Excalibur README)
+[README](https://github.com/KIT-CMS/Excalibur/blob/master/README.md "Excalibur README")
 for more information about installing and running *Excalibur*.
