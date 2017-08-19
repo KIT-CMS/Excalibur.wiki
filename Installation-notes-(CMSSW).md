@@ -107,3 +107,12 @@ as part of this repository:
 [`checkout_excalibur.sh`](https://github.com/KIT-CMS/Excalibur/checkout_excalibur.sh)
 Run this file in an empty CMSSW working area (under `src`) to check
 out all required packages.
+
+## Building *Excalibur*
+
+
+Once all packages have been checked out, *Excalibur* can be compiled with
+the `scramv1` command (provided as part of CMSSW):
+```
+scramv1 b -j12
+```
