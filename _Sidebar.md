@@ -1,4 +1,4 @@
-# [Excalibur Wiki](https://github.com/KIT-CMS/Excalibur/wiki/Artus-Overview)
+# [Excalibur Wiki](https://github.com/KIT-CMS/Excalibur/wiki)
 
 ## Getting Started
 
