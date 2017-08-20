@@ -104,7 +104,7 @@ git clone https://github.com/grid-control/grid-control -b r1982 $CMSSW_BASE/../g
 
 A checkout script containing all the above commands is available
 as part of this repository:
-[`checkout_excalibur.sh`](https://github.com/KIT-CMS/Excalibur/checkout_excalibur.sh)
+[`checkout_excalibur.sh`](https://github.com/KIT-CMS/Excalibur/blob/master/checkout_excalibur.sh)
 Run this file in an empty CMSSW working area (under `src`) to check
 out all required packages.
 
