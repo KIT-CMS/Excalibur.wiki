@@ -19,14 +19,20 @@ Python configuration file:
 excalibur.py /path/to/config.py
 ```
 
-If the configuration file is located in the `cfg/excalibur`
-subdirectory, then the filename can be used without providing the
-full path, and the extension `.py` can be omitted as well. The following
-commands are equivalent:
+The preferred location of configuration files is the `cfg/excalibur`
+subdirectory. For convenience, a relative path starting from this
+directory can be given instead of a full path, and the extension
+`.py` can be omitted. The following commands are equivalent:
 ```
-excalibur.py cfg/excalibur/example_config.py
-excalibur.py example_config
+excalibur.py /path/to/Excalibur/cfg/excalibur/example_subdirectory/example_config.py
+excalibur.py cfg/excalibur/example_subdirectory/example_config.py
+excalibur.py example_subdirectory/example_config.py
+excalibur.py example_subdirectory/example_config
 ```
+
+TAB-autocompletion is also implemented for `excalibur.py` and
+assumes the configuration file is located in a subdirectory
+of `cfg/excalibur`.
 
 To see a list of command line arguments and their description, run:
 ```
