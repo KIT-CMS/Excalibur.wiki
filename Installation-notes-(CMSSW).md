@@ -65,7 +65,6 @@ by cloning each one into its own subdirectory under `src`:
 git clone https://github.com/KIT-CMS/Kappa.git
 git clone https://github.com/KIT-CMS/KappaTools.git
 git clone https://github.com/KIT-CMS/Artus.git
-git clone https://github.com/KIT-CMS/TauRefit.git VertexRefit/TauRefit
 git clone https://github.com/cms-jet/JECDatabase.git --depth=1
 git clone https://github.com/KIT-CMS/Excalibur.git
 ```
@@ -76,7 +75,6 @@ version-controlled by the outer CMSSW git repository:
 echo /Kappa >> .git/info/exclude
 echo /KappaTools >> .git/info/exclude
 echo /Artus >> .git/info/exclude
-echo /VertexRefit >> .git/info/exclude
 echo /JECDatabase >> .git/info/exclude
 echo /Excalibur >> .git/info/exclude
 ```
