@@ -53,6 +53,10 @@ git cms-init
 ```
 This will allow you to add individual components from CMSSW by using
 the `git cms-addpkg` command.
+If you don't want to use your own fork of the official CMSSW git, you can force a direct clone by using:
+```
+git cms-init --upstream-only
+```
 
 Next, install the CMSSW package for applying jet energy corrections:
 ```
